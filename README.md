@@ -13,7 +13,7 @@ O **Fuel Calculator** é um aplicativo Android nativo desenvolvido para auxiliar
 O aplicativo conta com um design moderno focado em experiência do usuário (UX), trazendo componentes visuais limpos e respostas em tempo real.
 
 <div align="center">
-  <img src="https://github.com/EngSival/fuel-calculator-android/raw/main/app_demo.png" width="300" alt="Demonstração do Aplicativo Fuel Calculator"/>
+  <img src="https://github.com/EngSival/fuel-calculator-android/raw/main/images/app_demo.png" width="300" alt="Demonstração do Aplicativo Fuel Calculator"/>
 </div>
 
 ---
